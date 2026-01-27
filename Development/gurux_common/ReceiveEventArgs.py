@@ -33,8 +33,6 @@
 # ---------------------------------------------------------------------------
 from .GXCommon import GXCommon
 
-###Python 2 requires this
-#pylint: disable=bad-option-value,old-style-class
 class ReceiveEventArgs:
     """Argument class for IGXMedia data received events."""
     #pylint: disable=too-few-public-methods

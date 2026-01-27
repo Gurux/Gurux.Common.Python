@@ -34,9 +34,7 @@
 import datetime
 from .GXCommon import GXCommon
 
-###Python 2 requires this ot property is not working.
-#pylint: disable=bad-option-value, useless-object-inheritance
-class TraceEventArgs(object):
+class TraceEventArgs:
     #pylint: disable=too-few-public-methods
     """Argument class for IGXMedia connection and disconnection events."""
 

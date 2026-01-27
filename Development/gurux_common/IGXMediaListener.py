@@ -32,9 +32,8 @@
 #  Full text may be retrieved at http://www.gnu.org/licenses/gpl-2.0.txt
 # ---------------------------------------------------------------------------
 import abc
-ABC = abc.ABCMeta('ABC', (object,), {'__slots__': ()})
-class IGXMediaListener(ABC):
-    __metaclass__ = abc.ABCMeta
+
+class IGXMediaListener(abc.ABC):
     """Media component will notify events throught this interface."""
 
     @abc.abstractmethod

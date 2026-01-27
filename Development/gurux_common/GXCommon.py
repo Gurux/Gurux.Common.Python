@@ -33,8 +33,6 @@
 # ---------------------------------------------------------------------------
 import sys
 
-###Python 2 requires this
-#pylint: disable=bad-option-value,old-style-class
 class GXCommon:
     #pylint: disable=too-few-public-methods
     """General methods for communication."""
@@ -60,9 +58,6 @@ class GXCommon:
         if not value:
             return ""
         hexChars = ""
-        #Python 2.7 handles bytes as a string array. It's changed to bytearray.
-        if sys.version_info < (3, 0) and not isinstance(value, bytearray):
-            value = bytearray(value)
         for it in value:
             hexChars += GXCommon.__HEX_ARRAY[it >> GXCommon.__NIBBLE]
             hexChars += GXCommon.__HEX_ARRAY[it & GXCommon.__LOW_BYTE_PART]

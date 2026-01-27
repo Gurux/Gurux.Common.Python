@@ -33,4 +33,4 @@
 # ---------------------------------------------------------------------------
 
 class TimeoutException(IOError):
-    """Generic Timeout error. TimeoutError is not implemented to Python 2.7."""
+    """Generic Timeout error."""

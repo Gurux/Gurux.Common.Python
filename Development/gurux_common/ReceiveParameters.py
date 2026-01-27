@@ -32,9 +32,7 @@
 #  Full text may be retrieved at http://www.gnu.org/licenses/gpl-2.0.txt
 # ---------------------------------------------------------------------------
 
-###Python 2 requires this ot property is not working.
-#pylint: disable=bad-option-value, useless-object-inheritance
-class ReceiveParameters(object):
+class ReceiveParameters:
     """ReceiveParameters class is used when data is read synchronously."""
     #pylint: disable=too-few-public-methods
 
