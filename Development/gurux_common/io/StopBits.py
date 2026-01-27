@@ -31,14 +31,10 @@
 #  This code is licensed under the GNU General Public License v2.
 #  Full text may be retrieved at http://www.gnu.org/licenses/gpl-2.0.txt
 # ---------------------------------------------------------------------------
-try:
-    #pylint: disable=broad-except,no-name-in-module
-    from enum import IntEnum
-    __base = IntEnum
-except Exception:
-    __base = object
+#pylint: disable=broad-except,no-name-in-module
+from enum import IntEnum
 
-class StopBits(__base):
+class StopBits(IntEnum):
     """Specifies the number of stop bits used on the Serial Port."""
 
     ONE = 0

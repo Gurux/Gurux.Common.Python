@@ -32,13 +32,9 @@
 #  Full text may be retrieved at http://www.gnu.org/licenses/gpl-2.0.txt
 # ---------------------------------------------------------------------------
 #pylint: disable=broad-except,no-name-in-module
-try:
-    from enum import IntEnum
-    __base = IntEnum
-except Exception:
-    __base = object
+from enum import IntEnum
 
-class BaudRate(__base):
+class BaudRate(IntEnum):
     """Defines a list of commonly supported serial communication rates (baud rates)."""
     BAUD_RATE_38400 = 38400
     """38,400 baud."""

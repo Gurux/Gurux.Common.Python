@@ -32,13 +32,9 @@
 #  Full text may be retrieved at http://www.gnu.org/licenses/gpl-2.0.txt
 # ---------------------------------------------------------------------------
 #pylint: disable=broad-except,no-name-in-module
-try:
-    from enum import IntEnum
-    __base = IntEnum
-except Exception:
-    __base = object
+from enum import IntEnum
 
-class Parity(__base):
+class Parity(IntEnum):
     """Specifies the parity bit for a System.IO.Ports.SerialPort object."""
     NONE = 0
     """No parity check occurs."""
