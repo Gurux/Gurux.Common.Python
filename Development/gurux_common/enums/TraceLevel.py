@@ -31,16 +31,11 @@
 #  This code is licensed under the GNU General Public License v2.
 #  Full text may be retrieved at http://www.gnu.org/licenses/gpl-2.0.txt
 # ---------------------------------------------------------------------------
-from ..GXCommon import GXCommon
 
 #pylint: disable=no-name-in-module
-if GXCommon.getVersion() < (3, 6):
-    __base = object
-else:
-    from enum import IntFlag
-    __base = IntFlag
+from enum import IntFlag
 
-class TraceLevel(__base):
+class TraceLevel(IntFlag):
     ###Specifies trace levels.###
     #pylint: disable=too-few-public-methods
 

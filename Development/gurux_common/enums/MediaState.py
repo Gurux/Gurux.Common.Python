@@ -32,13 +32,9 @@
 #  Full text may be retrieved at http://www.gnu.org/licenses/gpl-2.0.txt
 # ---------------------------------------------------------------------------
 #pylint: disable=broad-except,no-name-in-module
-try:
-    from enum import Enum
-    __base = Enum
-except Exception:
-    __base = object
+from enum import Enum
 
-class MediaState(__base):
+class MediaState(Enum):
     #pylint: disable=too-few-public-methods
     """Available media state changes."""
 
