@@ -1,0 +1,6 @@
+include LICENSE
+include LICENSES/LicenseRef-Gurux-Commercial
+include README.md
+recursive-include gurux_common/locale *.pot *.po *.mo
+recursive-include tools *.py
+prune tests

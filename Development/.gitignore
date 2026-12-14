@@ -1,0 +1,2 @@
+# Reviewed gettext binaries are shipped with the library, including source builds.
+!gurux_common/locale/*/LC_MESSAGES/*.mo

@@ -38,14 +38,14 @@ with open("README.md", "r") as fh:
 
 setuptools.setup(
     name="gurux_common",
-    version="1.0.13",
+    version="2.0.0",
     author="Gurux Ltd",
     author_email="gurux@gurux.org",
     description="Gurux common helpers for device commmunication.",
     long_description=long_description,
     long_description_content_type="text/markdown",
     url="https://github.com/gurux/gurux.common.python",
-    packages=setuptools.find_packages(),
+    packages=setuptools.find_packages(exclude=("tests", "tests.*")),
     classifiers=[
         "Programming Language :: Python :: 2.7",
         "Programming Language :: Python :: 3",

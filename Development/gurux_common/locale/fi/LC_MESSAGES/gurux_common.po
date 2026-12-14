@@ -1,0 +1,79 @@
+# Finnish translations for Gurux Common.
+# SPDX-License-Identifier: GPL-2.0-only OR LicenseRef-Gurux-Commercial
+msgid ""
+msgstr ""
+"Language: fi\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Either count, eop or all_data must be set"
+msgstr "Aseta vähintään count, eop tai all_data"
+
+msgid "Empty EOP pattern"
+msgstr "EOP-kuvio on tyhjä"
+
+msgid "Invalid count or wait_time"
+msgstr "Virheellinen count- tai wait_time-arvo"
+
+msgid "Invalid data value"
+msgstr "Virheellinen data-arvo"
+
+msgid "Invalid source range"
+msgstr "Virheellinen lähdealue"
+
+msgid "Invalid trace payload range"
+msgstr "Virheellinen jäljitettävän datan alue"
+
+msgid "Receive buffer capacity exceeded"
+msgstr "Vastaanottopuskurin enimmäiskoko ylittyi"
+
+msgid "Require 0 < buffer_size <= maximum_size"
+msgstr "Kokojen on täytettävä ehto 0 < buffer_size <= maximum_size"
+
+msgid "Specify only buffer_size"
+msgstr "Anna vain buffer_size"
+
+msgid "Specify only sender_information"
+msgstr "Anna vain sender_information"
+
+msgid "Specify only trace_type"
+msgstr "Anna vain trace_type"
+
+msgid "Specify only {name}"
+msgstr "Anna vain {name}"
+
+msgid "Unexpected keyword argument: {name}"
+msgstr "Odottamaton nimetty parametri: {name}"
+
+msgid "count must be nonnegative"
+msgstr "Tavumäärä count ei saa olla negatiivinen"
+
+msgid "error must be an exception"
+msgstr "Arvon error on oltava poikkeusolio"
+
+msgid "reply must be bytes, bytearray, str or None"
+msgstr "Arvon reply on oltava bytes, bytearray, str tai None"
+
+msgid "{name} is a static helper class"
+msgstr "{name} on staattinen apuluokka"
+
+msgid "{old} is obsolete; use {new} instead."
+msgstr "{old} on vanhentunut; käytä sen sijaan {new}."
+
+msgid "Cannot release an unlocked transaction."
+msgstr "Varaamatonta yhteyttä ei voi vapauttaa."
+
+msgid "Expected a settings object."
+msgstr "Asetusten on oltava objekti."
+
+msgid "Invalid Boolean setting."
+msgstr "Virheellinen totuusarvo."
+
+msgid "Invalid byte range."
+msgstr "Virheellinen tavualue."
+
+msgid "Invalid option: {option}"
+msgstr "Virheellinen valitsin: {option}"
+
+msgid "Missing value for {tag}."
+msgstr "Valitsimen {tag} arvo puuttuu."

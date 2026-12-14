@@ -123,3 +123,7 @@ dmypy.json
 # Pyre type checker
 .pyre/
 *.zip
+
+# Local tests may contain confidential data.
+/Development/tests/
+/.github/scripts/test_*.py
