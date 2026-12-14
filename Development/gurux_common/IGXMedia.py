@@ -64,7 +64,8 @@ if GXCommon.getVersion() >= (2, 7):
 
             Returns Media name."""
 
-        @abc.abstractproperty
+        @property
+        @abc.abstractmethod
         def trace(self):
             """Trace level of the IGXMedia."""
 
@@ -135,7 +136,8 @@ if GXCommon.getVersion() >= (2, 7):
             """Validate Media settings for connection open. Returns table of media
             properties that must be set before media is valid to open."""
 
-        @abc.abstractproperty
+        @property
+        @abc.abstractmethod
         def eop(self):
             """End of the packet."""
 else:
@@ -166,7 +168,8 @@ else:
 
             Returns Media name."""
 
-        @abc.abstractproperty
+        @property
+        @abc.abstractmethod
         def trace(self):
             """Trace level of the IGXMedia."""
 
@@ -237,6 +240,7 @@ else:
             """Validate Media settings for connection open. Returns table of media
             properties that must be set before media is valid to open."""
 
-        @abc.abstractproperty
+        @property
+        @abc.abstractmethod
         def eop(self):
             """End of the packet."""

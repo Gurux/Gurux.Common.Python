@@ -31,30 +31,21 @@
 #  This code is licensed under the GNU General Public License v2.
 #  Full text may be retrieved at http://www.gnu.org/licenses/gpl-2.0.txt
 # ---------------------------------------------------------------------------
-from ..GXCommon import GXCommon
+"""Compatibility import for the original TraceLevel module."""
 
-#pylint: disable=no-name-in-module
-if GXCommon.getVersion() < (3, 6):
-    __base = object
+import sys
+
+if sys.version_info >= (3, 6):
+    from .trace_level import TraceLevel
 else:
-    from enum import IntFlag
-    __base = IntFlag
+    class TraceLevel:
+        """Trace constants for Python versions without enum.IntFlag."""
 
-class TraceLevel(__base):
-    ###Specifies trace levels.###
-    #pylint: disable=too-few-public-methods
+        OFF = 0x0
+        ERROR = 0x1
+        WARNING = 0x2
+        INFO = 0x4
+        VERBOSE = 0x8
 
-    OFF = 0x0
-    ###Output no tracing and debugging messages.###
 
-    ERROR = 0x1
-    ###Output error-handling messages.###
-
-    WARNING = 0x2
-    ###Output warnings and error-handling messages.###
-
-    INFO = 0x4
-    ###Output informational messages, warnings, and error-handling messages.###
-
-    VERBOSE = 0x8
-    ###Output all debugging and tracing messages.###
+__all__ = ["TraceLevel"]
